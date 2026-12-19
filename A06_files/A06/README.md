@@ -2,7 +2,7 @@
 
 **Name:** Yaser Alfarwati
 **Course:** BDA400 – Data Science Tools and Techniques
-**Repository:** https://github.com/yaseralfarwati/BDA400/tree/main/A06
+**Repository:** https://github.com/yaseralfarwati/BDA400/tree/main/A06_files/A06
 
 ## Project description
 A portfolio dashboard built with R Shiny. It fetches historical stock data from Yahoo Finance
